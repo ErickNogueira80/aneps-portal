@@ -2,9 +2,11 @@
 
 ## Como abrir o painel
 
-1. Entre em [app.powerbi.com](https://app.powerbi.com) com a conta que a Miner entregou para a Aneps.
-2. No menu da esquerda, clique em **Aplicativos**.
+1. Clique em **[Abrir o painel]({{ config.extra.app_url }})**, no topo de qualquer página deste portal.
+2. Entre com a conta que a Miner entregou para a Aneps.
 3. Abra o app da **Aneps**. Ele mostra o relatório que a sua conta pode ver.
+
+Pelo próprio Power BI: em [app.powerbi.com](https://app.powerbi.com), menu da esquerda › **Aplicativos** › **Aneps**.
 
 !!! tip "Dica"
     Salve o endereço do app nos favoritos do navegador depois de abri-lo pela primeira vez. O Power BI também tem app para celular (Android e iOS), com a mesma conta.

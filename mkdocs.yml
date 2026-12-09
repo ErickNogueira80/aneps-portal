@@ -22,12 +22,17 @@ theme:
   icon:
     repo: fontawesome/brands/github
 
+extra:
+  # Link do app do Power BI da Aneps. Trocar só aqui: vale para o menu, a página inicial e a página Relatórios.
+  app_url: &app_url https://app.powerbi.com/groups/me/apps
+
 extra_css:
   - assets/aneps.css
 
 plugins:
   - search:
       lang: pt
+  - macros
 
 markdown_extensions:
   - admonition
@@ -48,6 +53,7 @@ markdown_extensions:
 
 nav:
   - Início: index.md
+  - Relatórios: relatorios.md
   - Acesso: acesso.md
   - Páginas do painel: paginas.md
   - Atualização: atualizacao.md
@@ -55,3 +61,4 @@ nav:
   - Regras de negócio: regras.md
   - Dúvidas frequentes: duvidas.md
   - Suporte: suporte.md
+  - Abrir o painel: *app_url

@@ -18,6 +18,7 @@ Portal de suporte para o time da Aneps usar o painel de certificações no Power
 - **09/12/2026 · Custo zero:** a Aneps tem pouco recurso. Comparamos o GitHub Pages, o artefato do Claude, o SharePoint e o Notion/GitBook. Escolhemos o **GitHub Pages com MkDocs Material**: é gratuito, versionado e não depende da conta de ninguém depois de ir para a organização da Miner.
 - **Site público:** o GitHub Pages só é privado no GitHub Enterprise. Por isso o portal não leva IDs técnicos (workspace, modelo, job, warehouse), e-mails das contas nem dados pessoais. As contas aparecem como "visão completa" e "consultas".
 - **Migração para a Miner:** o repositório nasceu no GitHub do Erick porque ele é só colaborador na organização `miner-bi` e não pode criar repositório lá. Para migrar, um dono da `miner-bi` dá ao Erick permissão de criar repositórios (ou o torna membro), e o Erick usa *Settings › Transfer* para `miner-bi`. Depois disso, é só reativar o Pages (Settings › Pages › Source: GitHub Actions). O endereço muda para `miner-bi.github.io/aneps-portal`; dá para pôr um domínio próprio, por exemplo `aneps.minerbi.com.br`, com um CNAME no DNS da Miner.
+- **09/12/2026 · Link do app, como no portal da Stars:** há um botão "Abrir o painel" fixo no menu, um botão na página inicial e a página **Relatórios**, com um cartão por relatório (Abrir no Power BI, Ver as páginas, Regras). O link fica num lugar só: `extra.app_url` no `mkdocs.yml`. Por enquanto ele aponta para a lista de apps do Power BI (`app.powerbi.com/groups/me/apps`); quando o Erick passar o link do app da Aneps, troque lá e republique.
 - **Suporte:** por enquanto, o suporte é pedido ao Erick pelos canais que a Aneps já usa. Um Microsoft Forms da Miner pode substituir isso depois.
 
 ## Como rodar
@@ -35,7 +36,7 @@ Publicação automática: `extras/publicar.yml` é um workflow do GitHub Actions
 ## Estrutura
 
 - `mkdocs.yml`: menu, tema e cores
-- `docs/*.md`: uma página por assunto (índice, acesso, páginas, atualização, arquitetura, regras, dúvidas, suporte)
+- `docs/*.md`: uma página por assunto (índice, relatórios, acesso, páginas, atualização, arquitetura, regras, dúvidas, suporte)
 - `docs/assets/`: logo da Aneps (normal e branco), favicon e CSS com as cores da marca
 
 ## Manutenção

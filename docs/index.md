@@ -14,15 +14,20 @@ O painel de certificações da Aneps mostra **inscrições, candidatos, financei
 
 Este portal explica o que tem em cada página, de quando são os números e como cada um é contado.
 
+<div class="aneps-cta" markdown>
+[:material-chart-box-outline: Abrir o painel no Power BI]({{ config.extra.app_url }}){ .md-button .md-button--primary target="_blank" rel="noopener" }
+<small>Entre com a conta da Aneps. O app mostra o relatório que a sua conta pode ver.</small>
+</div>
+
 <div class="grid cards" markdown>
 
--   :material-login: **Acesso**
+-   :material-chart-box-outline: **Relatórios**
 
     ---
 
-    Como abrir o painel e o que cada conta enxerga.
+    Os dois relatórios, quem acessa cada um e o botão para abrir.
 
-    [:octicons-arrow-right-24: Acesso](acesso.md)
+    [:octicons-arrow-right-24: Relatórios](relatorios.md)
 
 -   :material-view-dashboard-outline: **Páginas do painel**
 
