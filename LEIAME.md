@@ -28,7 +28,9 @@ python -m venv .venv
 .venv/Scripts/mkdocs serve      # prévia em http://127.0.0.1:8000
 ```
 
-Publicar: commit e push na `main`. O workflow `.github/workflows/publicar.yml` faz o build (`mkdocs build --strict`) e publica no Pages.
+Publicar: commit e push na `main` e depois `mkdocs gh-deploy`. O comando gera o site e o envia para a branch `gh-pages`, que é a que o GitHub Pages serve.
+
+Publicação automática: `extras/publicar.yml` é um workflow do GitHub Actions que faz o build e publica a cada push. Ele não está ativo porque o login do `gh` não tem a permissão `workflow`. Para ativar, rode `gh auth refresh -s workflow`, mova o arquivo para `.github/workflows/` e mude o Pages para *Source: GitHub Actions*. Vale fazer isso na migração para a `miner-bi`.
 
 ## Estrutura
 
