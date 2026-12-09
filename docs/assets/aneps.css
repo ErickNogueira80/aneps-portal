@@ -1,0 +1,21 @@
+/* Cores da marca Aneps (tiradas do logo) */
+:root {
+  --md-primary-fg-color: #1f2159;
+  --md-primary-fg-color--light: #2e3178;
+  --md-primary-fg-color--dark: #15173f;
+  --md-accent-fg-color: #1f75bb;
+  --md-typeset-a-color: #1f75bb;
+}
+
+.aneps-hero {
+  text-align: center;
+  margin: 1rem 0 2rem;
+}
+.aneps-hero img {
+  max-width: 320px;
+  width: 70%;
+}
+
+.md-typeset .grid.cards > ul > li {
+  border-radius: 8px;
+}

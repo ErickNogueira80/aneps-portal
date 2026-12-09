@@ -1,0 +1,57 @@
+site_name: Portal Aneps · Painel de Certificações
+site_description: Guia do painel de certificações da Aneps no Power BI
+copyright: Feito pela Miner para o time da Aneps
+
+theme:
+  name: material
+  language: pt-BR
+  logo: assets/logo-branco.png
+  favicon: assets/favicon.png
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - assets/aneps.css
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Início: index.md
+  - Acesso: acesso.md
+  - Páginas do painel: paginas.md
+  - Atualização: atualizacao.md
+  - Arquitetura: arquitetura.md
+  - Regras de negócio: regras.md
+  - Dúvidas frequentes: duvidas.md
+  - Suporte: suporte.md
